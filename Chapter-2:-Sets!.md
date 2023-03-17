@@ -13,7 +13,7 @@ SUMMARY:
 - Cantor's Diagonalization
 - For any set of ordinal numbers (finite or infinite), there's a first ordinal successor number.
 - Cardinalities themselves are well-ordered.
-- 2 different ways of generating larger infinities: - Real numbers: $2^{\aleph_0$} and - $\aleph_1$
+- 2 different ways of generating larger infinities: - Real numbers: $2^(\aleph_0)$ and - $\aleph_1$
 - is there any infinity of intermediate size between the infinity of the integers and the infinity of the reals?
 - To find an infinite set of real numbers that couldn't be put into one-to-one correspondence with the natural numbers or the real numbers.
 - Cantor didn't believe in this: The Continuum Hypothesis
